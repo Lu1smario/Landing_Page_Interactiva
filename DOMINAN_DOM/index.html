@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabores de Sonsonate | Gastronomía Salvadoreña</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#inicio" class="nav-logo">Sabores Magistrales</a>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#servicios">Platillos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="inicio">
+    <div class="hero-tag">Izalco · Nahuizalco · Sonsonate</div>
+    <h1>El sabor auténtico del occidente salvadoreño</h1>
+    <p>Descubre la riqueza gastronómica de nuestros pueblos, donde cada platillo cuenta la historia de nuestra tierra y nuestra gente.</p>
+    <a href="#servicios" class="cta">Ver platillos típicos</a>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros">
+    <div class="nosotros-inner">
+      <h2 class="section-title">Nuestra Historia</h2>
+      <div class="divider"></div>
+      <p>Somos un colectivo de cocineras y familias de Izalco, Nahuizalco y Sonsonate que preservan las recetas originales de la gastronomía pipil y ladina del occidente de El Salvador. Aquí la comida no es solo alimento: es identidad, memoria y celebración.</p>
+      <p>Desde el famoso <em>atol shuco</em> que se sirve al amanecer en los mercados de Nahuizalco, hasta las <em>pupusas de loroco</em> de Izalco y el <em>pescado en salsa de chipilín</em> que abunda en Sonsonate, cada plato nace de ingredientes locales y manos que llevan generaciones en la cocina.</p>
+      <div class="nosotros-datos">
+        <div class="dato"><span>Municipios representados</span></div>
+        <div class="dato"><span>Recetas tradicionales</span></div>
+        <div class="dato"><span>Ingredientes locales</span></div>
+        <div class="dato"><span>Años preservando la tradición</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS / PLATILLOS -->
+  <section id="servicios">
+    <div class="servicios-inner">
+      <h2 class="section-title">Platillos Típicos</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Una muestra de la cocina viva del occidente</p>
+      <div class="cards-grid">
+
+        <div class="card">
+          <div class="card-img">🌽</div>
+          <div class="card-body">
+            <h3>Atol Shuco</h3>
+            <p>Bebida ancestral pipil de maíz negro fermentado, servida caliente con frijoles y chile. Clásico del mercado de Nahuizalco al amanecer.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">🫓</div>
+          <div class="card-body">
+            <h3>Pupusas de Loroco</h3>
+            <p>La pupusa de maíz rellena de loroco con queso es el orgullo de Izalco. Se acompaña de curtido y salsa de tomate casera.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">🍲</div>
+          <div class="card-body">
+            <h3>Sopa de Pata</h3>
+            <p>Caldo espeso con pata de res, elote, güisquil y yuca. Reconfortante y generoso, infaltable en los comedores de Sonsonate.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">🌿</div>
+          <div class="card-body">
+            <h3>Tamales de Chipilín</h3>
+            <p>Masa de maíz mezclada con hojas frescas de chipilín, rellenos de pollo o cerdo. Sabor vegetal único de la cocina sonsonateca.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">🐟</div>
+          <div class="card-body">
+            <h3>Pescado Frito con Yuca</h3>
+            <p>Pargo fresco frito acompañado de yuca cocida y ensalada de repollo. Especialidad de los restaurantes a orillas del río Sensunapán.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img">🍬</div>
+          <div class="card-body">
+            <h3>Dulces Típicos de Nahuizalco</h3>
+            <p>Cocadas, melcochas y dulce de panela elaborados por artesanos nahuizalquenses, famosos en todo El Salvador.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO -->
+  <section id="contacto">
+    <div class="form-wrap">
+      <h2 class="section-title">Contáctanos</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">¿Quieres saber más, colaborar o reservar un evento? Escríbenos.</p>
+
+      <form id="contactForm" novalidate>
+
+        <div class="form-group">
+          <label for="nombre">Nombre completo *</label>
+          <input type="text" id="nombre" placeholder="Tu nombre" />
+          <span class="field-error" id="err-nombre">Por favor ingresa tu nombre.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo electrónico *</label>
+          <input type="email" id="email" placeholder="correo@ejemplo.com" />
+          <span class="field-error" id="err-email">Ingresa un correo válido.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="municipio">Municipio de interés</label>
+          <select id="municipio">
+            <option value="">Selecciona un municipio</option>
+            <option>Izalco</option>
+            <option>Nahuizalco</option>
+            <option>Sonsonate</option>
+            <option>Otro</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Mensaje *</label>
+          <textarea id="mensaje" rows="4" placeholder="Escribe tu consulta o comentario..."></textarea>
+          <span class="field-error" id="err-mensaje">El mensaje no puede estar vacío.</span>
+        </div>
+
+        <button type="submit" class="btn-enviar">Enviar mensaje</button>
+      </form>
+
+      <div id="form-exito">✅ ¡Mensaje enviado! Nos pondremos en contacto pronto.</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© <span id="anio"></span> Sabores de Sonsonate · Izalco, Nahuizalco &amp; Sonsonate, El Salvador</p>
+    <p>Diseño y desarrollo: <a href="#">Gastronomía Sonsonate</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
